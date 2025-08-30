@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+body{
+  overflow-x: hidden;
+}
+.carousel-caption{
+    position: absolute;
+    top: 320px;
+    right: 1000px!important;
+}
+.carousel-caption h1{
+    font-size: 4rem!important;
+}
+.carousel-caption a{
+    padding: 15px;
+    width: 120px;
+}
+.section-padding{
+    padding: 100px o;
+}
+.star{
+    height: 80px;
+    width: 80px;
+}
+.card-body{
+    height: 320px;
+    width: 820px;
+}
+.dua{
+    height: 2000px;
+    width: 150%;
+}
+.spray{
+    width: 250px;
+    height: 200px;
+    position: absolute;
+    top: 3600px;
+    left: 1300px;
+}
+.carousel-caption{
+   margin-right: 0px;
+}
+.carousel-item img {
+  max-height: 920px; 
+  min-height: 500px;
+  object-fit: cover;
+}
